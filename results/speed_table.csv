@@ -1,0 +1,14 @@
+key,model,params,GFLOPs,weights_MB,mAP50,mAP50_95,P,R,e2e_ms_GPU,NMS_ms,GPU_fp32_ms,GPU_fp16_ms,GPU_fp16_p90_ms,GPU_fp16_FPS,GPU,CPU_ms,CPU_FPS,CPU_threads
+asstem,YOLO11n + training + learned filter,2606627,0.0,5.52,0.781,0.473,0.716,0.735,14.24,1.15,8.55,11.82,15.77,84.6,Tesla T4,247.6,4.0,1
+aug,YOLO11n + damaged-photo training,2606098,6.57,5.51,0.792,0.476,0.742,0.743,16.82,1.41,8.24,10.11,11.0,98.9,Tesla T4,165.26,6.1,1
+baseline,YOLO11n baseline,2606098,6.57,5.51,0.799,0.47,0.746,0.757,13.91,1.16,8.27,11.95,15.86,83.7,Tesla T4,115.24,8.7,1
+bilateral,YOLO11n + training + bilateral filter,2606098,6.57,5.52,0.777,0.467,0.765,0.707,17.9,1.17,13.16,13.05,13.95,76.6,Tesla T4,257.77,3.9,1
+fixedblur,YOLO11n + training + fixed blur (ours),2606098,6.57,5.52,0.781,0.475,0.72,0.723,14.43,1.19,8.55,12.35,17.07,81.0,Tesla T4,172.59,5.8,1
+gauss,YOLO11n + training + Gaussian filter,2606098,6.57,5.52,0.791,0.473,0.752,0.716,17.27,1.39,8.45,9.69,10.47,103.2,Tesla T4,187.89,5.3,1
+median,YOLO11n + training + median filter,2606098,6.57,5.52,0.788,0.475,0.722,0.749,49.22,1.35,43.48,23.5,23.96,42.6,Tesla T4,583.3,1.7,1
+yolo11s_base,YOLO11s baseline,9430114,21.68,19.19,0.784,0.473,0.725,0.739,15.42,1.22,10.17,9.54,10.48,104.8,Tesla T4,311.48,3.2,1
+yolov8n_base,YOLOv8n baseline,3139218,8.76,6.52,0.786,0.464,0.693,0.751,11.9,1.21,6.04,9.16,12.33,109.2,Tesla T4,133.33,7.5,1
+baseline-tt-fixedblur,baseline-tt-fixedblur,2606098,6.57,5.51,0.773,0.446,0.702,0.734,14.56,1.2,10.98,10.38,11.56,96.4,Tesla T4,153.21,6.5,1
+baseline-tt-gauss,baseline-tt-gauss,2606098,6.57,5.51,0.721,0.405,0.674,0.67,17.98,1.48,8.55,9.68,10.88,103.3,Tesla T4,192.23,5.2,1
+baseline-tt-median,baseline-tt-median,2606098,6.57,5.51,0.776,0.45,0.676,0.763,49.79,1.3,42.47,23.21,23.49,43.1,Tesla T4,584.24,1.7,1
+baseline-tt-bilateral,baseline-tt-bilateral,2606098,6.57,5.51,0.771,0.441,0.666,0.731,19.93,1.28,12.0,13.04,14.11,76.7,Tesla T4,256.22,3.9,1
